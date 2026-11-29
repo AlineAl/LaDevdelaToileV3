@@ -52,7 +52,7 @@ Les sketchnote sont des notes illustrées. Cela peut être un bon moyen de struc
 
 L'image joue un rôle important dans nos façons de comprendre, c'est elle qui nous permet d'aller de plus en plus loin dans l'abstraction. Nous sommes capables de comprendre ce que nous sommes capables d'imaginer. N'avez-vous jamais remarqué quand vous codez sur une nouvelle feature avec des notions nouvelles, que vos pensées et idées sont comme floues ? Et que tout vous paraît clair une fois que vous avez réussi à visualiser le fonctionnement de cette feature ?
 
-Pour en savoir plus, je vous invite à regarder le travail de [Amelie Benoit](https://amelie.tech/fr/blog/sketchnote-initiation/) qui a fait un super article très complet sur le sujet.
+Pour en savoir plus, je vous invite à regarder le travail de [Amelie Benoit](https://github.com/abenoit/sketchnotes/tree/main) qui a partagé un grand nombre de sketchnotes réalisées lors de conférences techniques.
 
 ## Conclusion
 
